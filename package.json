@@ -21,7 +21,7 @@
   "homepage": "https://github.com/ArleysGatica/Backend-Node.Js#readme",
   "devDependencies": {
     "@types/faker": "^6.6.9",
-    "eslint": "^8.20.0",
+    "eslint": "^10.16.0",
     "eslint-config-prettier": "^8.5.0",
     "eslint-plugin-prettier": "^4.2.1",
     "nodemon": "^2.0.19",
